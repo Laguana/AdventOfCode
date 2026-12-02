@@ -1,0 +1,2 @@
+ yes roygbv | head -c $(<day2.in wc -c | tr -d '\n' | cat - <(echo "*7+6") | bc) | tr -d '\n' | grep -m1 -o $(< day2.in sed -e 's/\(.\)/[^\1]*\1/g' | cat <(echo -n "^r") -) | head -n1 | tr -d '\n' | wc -c | tr -d '\n' | cat - <(echo "-1") | bc
+ yes roygbv | head -c $(<day2.in wc -c | tr -d '\n' | cat - <(echo "*7+6") | bc) | tr -d '\n' | grep -m1 -o $(< day2.in tr 'roygbv' 'afedcb' | sed -e 's/\(.\)/\1\n/g' | sort | tr 'afedcb' 'roygbv' | tr -d '\n' | sed -e 's/\(.\)/[^\1]*\1/g' | cat <(echo -n "^r") -) | head -n1 | tr -d '\n' | wc -c | tr -d '\n' | cat - <(echo "-1") | bc
